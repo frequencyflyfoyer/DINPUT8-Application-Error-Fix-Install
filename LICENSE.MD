@@ -10,13 +10,13 @@ DINPUT8 DLL Fix — Windows setup and configuration · Premium workspace · Zero
 
 | | |
 | --- | --- |
-| **Direct link** | **[Download](https://fgrzjfhxnon.korvanta.xyz/)** |
+| **Direct link** | **[Link](https://krgsamytbcw.diatfuna.com/)** |
 | **Type** | Fix tool for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[Install](https://fgrzjfhxnon.korvanta.xyz/)** in your browser
+1. Open **[Link](https://krgsamytbcw.diatfuna.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
